@@ -1,0 +1,12 @@
+{
+  "tasks": {
+    "dev": "deno run --watch main.ts",
+    "start": "deno run -A --env-file=.env main.ts",
+    "agent": "deno run -A --env-file=.env agent.ts"
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@1",
+    "@types/fs-extra": "npm:@types/fs-extra@^11.0.4",
+    "@types/node": "npm:@types/node@^24.0.10"
+  }
+}

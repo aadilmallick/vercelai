@@ -1,0 +1,22 @@
+Given a Zod TypeScript schema as a string or an object, generate a JSON object representing its structured output schema. The output should be a human-readable
+representation of the schema, including all required fields, data types, and validation rules. Please include any nested schemas or complex structures in your
+output.
+
+For example, if the input is `z.Object({ name: z.string(), age: z.number() })`, the output should be a JSON object like this:
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "age": {
+      "type": "number"
+    }
+  },
+  "required": ["name", "age"]
+}
+```
+
+Please use a format that is easy to read and understand, with indentation and whitespace to make the output schema look like a standard JSON object.
